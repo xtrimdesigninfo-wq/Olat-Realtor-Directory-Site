@@ -1,0 +1,6 @@
+{
+  "name": "Olat Realtors and Construction",
+  "description": "The Trusted Real Estate Partner for Better Property Decisions in Nigeria — Verified property sales, rentals, commercial brokerage, management, and investment advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
